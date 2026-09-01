@@ -13,5 +13,40 @@
     "package": "PTE",
     "url": "https://github.com/kapelner/PTE",
     "subdir": "PTE"
+  },
+  {
+    "package": "ICEbox",
+    "url": "https://github.com/kapelner/ICEbox",
+    "subdir": "ICEbox"
+  },
+  {
+    "package": "fastLogisticRegressionWrap",
+    "url": "https://github.com/kapelner/fastLogisticRegressionWrap",
+    "subdir": "fastLogisticRegressionWrap"
+  },
+  {
+    "package": "bartMachineJARs",
+    "url": "https://github.com/kapelner/bartMachine",
+    "subdir": "bartMachineJARs"
+  },
+  {
+    "package": "bartMachine",
+    "url": "https://github.com/kapelner/bartMachine",
+    "subdir": "bartMachine"
+  },
+  {
+    "package": "YARFJARs",
+    "url": "https://github.com/kapelner/YARF",
+    "subdir": "YARFJARs"
+  },
+  {
+    "package": "YARF",
+    "url": "https://github.com/kapelner/YARF",
+    "subdir": "YARF"
+  },
+  {
+    "package": "optDesignSlopeInt",
+    "url": "https://github.com/kapelner/optDesignSlopeInt",
+    "subdir": "optDesignSlopeInt"
   }
 ]
