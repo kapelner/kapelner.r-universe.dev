@@ -8,5 +8,10 @@
     "package": "GreedyExperimentalDesign",
     "url": "https://github.com/kapelner/GreedyExperimentalDesign",
     "subdir": "GreedyExperimentalDesign"
+  },
+  {
+    "package": "PTE",
+    "url": "https://github.com/kapelner/PTE",
+    "subdir": "PTE"
   }
 ]
