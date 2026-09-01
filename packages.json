@@ -3,5 +3,10 @@
     "package": "EDI",
     "url": "https://github.com/kapelner/EDI",
     "subdir": "R/EDI"
+  },
+  {
+    "package": "GreedyExperimentalDesign",
+    "url": "https://github.com/kapelner/GreedyExperimentalDesign",
+    "subdir": "GreedyExperimentalDesign"
   }
 ]
