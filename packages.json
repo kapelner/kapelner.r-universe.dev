@@ -35,11 +35,6 @@
     "subdir": "bartMachine"
   },
   {
-    "package": "YARFJARs",
-    "url": "https://github.com/kapelner/YARF",
-    "subdir": "YARFJARs"
-  },
-  {
     "package": "YARF",
     "url": "https://github.com/kapelner/YARF",
     "subdir": "R"
