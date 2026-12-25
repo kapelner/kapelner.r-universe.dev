@@ -42,7 +42,7 @@
   {
     "package": "YARF",
     "url": "https://github.com/kapelner/YARF",
-    "subdir": "YARF"
+    "subdir": "R"
   },
   {
     "package": "optDesignSlopeInt",
